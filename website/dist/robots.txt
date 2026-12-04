@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /feedback.html
+Disallow: /goodbye.html
+
+Sitemap: https://pixelbuddy.harshitkandoi.in/sitemap.xml
